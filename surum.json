@@ -9,10 +9,10 @@
   "code": 8,
   "file": "UzakPC.apk",
   "sha256": "7e1d1ca1ca16a21a475decab2e5f46f2556475d3b658bcf1824df82401ee4c40",
-  "notes": "Ayarlarda aç/kapat anahtarları, tek Ayarlar düğmesi, sonucu ekranda kalan güncelleme penceresi, Film seçiliyken gelmeyen ses için düzeltme.",
+  "notes": "Televizyonda kumandanın oklarıyla kullanılan ekran klavyesi: kod girerken rakamlar, bağlıyken PC'ye yazmak için harfler. Film seçiliyken gelmeyen ses için düzeltme.",
   "patch": {
    "base": 8,
-   "number": 1,
+   "number": 2,
    "file": "UzakPC-8.yama"
   }
  }
