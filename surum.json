@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "1.6",
+  "version": "1.7",
   "file": "UzakPC.exe",
-  "sha256": "1bb8b975e6e6a8cf278af209637ec53afbeb4c8449e8bd74d4c3a22d9f6121b4"
+  "sha256": "40e143c31280dfdd2e3ac65d0d70c95a674e77923a3c070e26e6b854caf31f78"
  },
  "android": {
-  "version": "1.1",
-  "code": 2,
+  "version": "1.2",
+  "code": 3,
   "file": "UzakPC.apk",
-  "sha256": "a489a2a0d1e0a0a49b35151d2d3b61e663d606a946a02b4050398d26d905c947",
-  "notes": "Uygulama artık kendini güncelleyebilir."
+  "sha256": "86bcf33c97e643f55b417dcb9cb6f0374b70e2874ed81c78bb33ac735c2511d1",
+  "notes": "Artık IP adresi gerekmez. PC'ye yalnız kodla, farklı ağdan da bağlanabilirsin."
  }
 }
