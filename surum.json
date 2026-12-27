@@ -1,8 +1,8 @@
 {
  "windows": {
-  "version": "1.5",
+  "version": "1.6",
   "file": "UzakPC.exe",
-  "sha256": "221208310b3207eed70579a7b25c14f7c02fb00406cdbaff8984af5c14da2838"
+  "sha256": "1bb8b975e6e6a8cf278af209637ec53afbeb4c8449e8bd74d4c3a22d9f6121b4"
  },
  "android": {
   "version": "1.1",
