@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "1.7",
+  "version": "1.8",
   "file": "UzakPC.exe",
-  "sha256": "40e143c31280dfdd2e3ac65d0d70c95a674e77923a3c070e26e6b854caf31f78"
+  "sha256": "824fd17b2f88302e640b9f89bd09b86ead8f8cab331a4b33495518c6af2d4378"
  },
  "android": {
-  "version": "1.2",
-  "code": 3,
+  "version": "1.3",
+  "code": 4,
   "file": "UzakPC.apk",
-  "sha256": "86bcf33c97e643f55b417dcb9cb6f0374b70e2874ed81c78bb33ac735c2511d1",
-  "notes": "Artık IP adresi gerekmez. PC'ye yalnız kodla, farklı ağdan da bağlanabilirsin."
+  "sha256": "54bda2c91f23a9630b7e6aeae7e119f50c600db6d0fbb34d947a75f8ef0b661e",
+  "notes": "Bağlanma seçeneklerinin adları yenilendi: Ekranı kontrol et, Ayrı masaüstü, Tek program. Sürüm numarası ana ekranda yazar."
  }
 }
