@@ -1,14 +1,19 @@
 {
  "windows": {
-  "version": "2.2",
+  "version": "2.3",
   "file": "UzakPC.exe",
-  "sha256": "3b919e7a1395c129e7cabfb3e0bc3b00e1d0b10a89b4c361932b3b651e1c63b2"
+  "sha256": "b3f8ae98c2869674906c7cfdbf401dded99a2f4c2f2f2b5173ac970d64f8c750"
  },
  "android": {
   "version": "1.7",
   "code": 8,
   "file": "UzakPC.apk",
   "sha256": "7e1d1ca1ca16a21a475decab2e5f46f2556475d3b658bcf1824df82401ee4c40",
-  "notes": "Televizyonda da çalışır. Tek düğmeyle cihaz ekleme, ayarlar, beş görüntü seçeneği, sürüklenen üç nokta ve yatay tam ekran geldi. Ses çalma cızırtıyı önleyecek biçimde yenilendi. Küçük güncellemeler artık uygulamayı yeniden kurmadan gelir."
+  "notes": "Ayarlarda aç/kapat anahtarları, tek Ayarlar düğmesi, sonucu ekranda kalan güncelleme penceresi, Film seçiliyken gelmeyen ses için düzeltme.",
+  "patch": {
+   "base": 8,
+   "number": 1,
+   "file": "UzakPC-8.yama"
+  }
  }
 }
