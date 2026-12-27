@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "1.9",
+  "version": "2.0",
   "file": "UzakPC.exe",
-  "sha256": "97a9e8148ba8764a57f9242d328836718932061793a08090e3c02dedf47174bb"
+  "sha256": "5f2a926882147919983da939f78750d60560f407bf279bfe63dd6100be19b17e"
  },
  "android": {
-  "version": "1.4",
-  "code": 5,
+  "version": "1.5",
+  "code": 6,
   "file": "UzakPC.apk",
-  "sha256": "a7353ea9d09bd73644aab11268de1bb15aca3ce2d1795178164c12cf0dd09634",
-  "notes": "Telefonunu PC'den görüp kullanabilirsin. Sonraki güncellemeler Android izin verirse sormadan kurulur."
+  "sha256": "89ff31fc698c0423a55ee7894a297389a1d434335d7e21847bc48cfb92bf921c",
+  "notes": "Görüntü artık video olarak geliyor, farklı ağda daha akıcı. PC'nin sesini duyabilir, düğmesinden açıp kapatabilirsin. İkisi için PC'de UzakPC 2.0 gerekir. Telefonu kontrol izni engellenirse uygulama adımları gösterir."
  }
 }
