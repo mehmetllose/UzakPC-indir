@@ -3,5 +3,12 @@
   "version": "1.5",
   "file": "UzakPC.exe",
   "sha256": "221208310b3207eed70579a7b25c14f7c02fb00406cdbaff8984af5c14da2838"
+ },
+ "android": {
+  "version": "1.1",
+  "code": 2,
+  "file": "UzakPC.apk",
+  "sha256": "a489a2a0d1e0a0a49b35151d2d3b61e663d606a946a02b4050398d26d905c947",
+  "notes": "Uygulama artık kendini güncelleyebilir."
  }
 }
