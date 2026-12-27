@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "2.0",
+  "version": "2.1",
   "file": "UzakPC.exe",
-  "sha256": "5f2a926882147919983da939f78750d60560f407bf279bfe63dd6100be19b17e"
+  "sha256": "09bd4339a69618b1e1c1d19da3c20622dba57e5b2ccb890abcd8d3ac47b9e8d6"
  },
  "android": {
-  "version": "1.5",
-  "code": 6,
+  "version": "1.6",
+  "code": 7,
   "file": "UzakPC.apk",
-  "sha256": "89ff31fc698c0423a55ee7894a297389a1d434335d7e21847bc48cfb92bf921c",
-  "notes": "Görüntü artık video olarak geliyor, farklı ağda daha akıcı. PC'nin sesini duyabilir, düğmesinden açıp kapatabilirsin. İkisi için PC'de UzakPC 2.0 gerekir. Telefonu kontrol izni engellenirse uygulama adımları gösterir."
+  "sha256": "603b97aeabd0d6cdb677ab683771b319714522f7adab19fb54e1f69da0d3a3eb",
+  "notes": "Donmalar için görüntü yolu yenilendi. Farklı ağda cihazlar doğrudan bağlanmayı dener, olmazsa eski yol sürer. Android uygulaması tam ekran açılır, bağlıyken düğmeler sağ kenardaki üç noktada. PC'den kullanırken telefonun sesi de gelir."
  }
 }
