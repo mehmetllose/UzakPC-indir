@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "2.4",
+  "version": "2.5",
   "file": "UzakPC.exe",
-  "sha256": "6787c78495da25e274755f095c13cab7302ec740254606c5610f099ce6d3927c"
+  "sha256": "56d9eb00cfa62fcb97150fd4378952652bf8f30cfb15fc3ebe33ebe61a847b16"
  },
  "android": {
   "version": "1.7",
   "code": 8,
   "file": "UzakPC.apk",
   "sha256": "7e1d1ca1ca16a21a475decab2e5f46f2556475d3b658bcf1824df82401ee4c40",
-  "notes": "Kopan bağlantı kendiliğinden yeniden kurulur. Televizyonda görüntü daha net, boş kenarlar siyah. Televizyon için ekran klavyesi ve Film sesi düzeltmesi de bu güncellemede.",
+  "notes": "Aynı ağdaki cihazlar kendiliğinden bulunur, basınca kaydetmeyi sorar. Film izlerken boş kenarlarda filmin renkleri ışıldar ve ekranı doldurma seçeneği geldi. Menü ve simgeler yenilendi.",
   "patch": {
    "base": 8,
-   "number": 3,
+   "number": 4,
    "file": "UzakPC-8.yama"
   }
  }
