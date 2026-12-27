@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "2.3",
+  "version": "2.4",
   "file": "UzakPC.exe",
-  "sha256": "b3f8ae98c2869674906c7cfdbf401dded99a2f4c2f2f2b5173ac970d64f8c750"
+  "sha256": "6787c78495da25e274755f095c13cab7302ec740254606c5610f099ce6d3927c"
  },
  "android": {
   "version": "1.7",
   "code": 8,
   "file": "UzakPC.apk",
   "sha256": "7e1d1ca1ca16a21a475decab2e5f46f2556475d3b658bcf1824df82401ee4c40",
-  "notes": "Televizyonda kumandanın oklarıyla kullanılan ekran klavyesi: kod girerken rakamlar, bağlıyken PC'ye yazmak için harfler. Film seçiliyken gelmeyen ses için düzeltme.",
+  "notes": "Kopan bağlantı kendiliğinden yeniden kurulur. Televizyonda görüntü daha net, boş kenarlar siyah. Televizyon için ekran klavyesi ve Film sesi düzeltmesi de bu güncellemede.",
   "patch": {
    "base": 8,
-   "number": 2,
+   "number": 3,
    "file": "UzakPC-8.yama"
   }
  }
