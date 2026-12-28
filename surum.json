@@ -1,14 +1,19 @@
 {
  "windows": {
-  "version": "3.1",
+  "version": "3.2",
   "file": "UzakPC.exe",
-  "sha256": "1cc06d01f3aad5a78f59726d8a725489bd6c9f999dc3c0b58fe4673a83deaed8"
+  "sha256": "a8d40f562c82ecd3b438ad77529f05eec1287966bb73ec105757a08b0bc816b2"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Giriş ekranında bağlanma, aynı ağ simgesi, daha az takılma, PC'de kenar ışığı, yenilenen telefon ana ekranı"
+  "notes": "Filmde ağ takılmaları gizlenir, altyazılı filmde de kenar ışığı",
+  "patch": {
+   "base": 15,
+   "number": 1,
+   "file": "UzakPC-15.yama"
+  }
  }
 }
