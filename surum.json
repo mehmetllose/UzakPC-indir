@@ -1,14 +1,19 @@
 {
  "windows": {
-  "version": "2.9.1",
+  "version": "2.10",
   "file": "UzakPC.exe",
-  "sha256": "9cf565034fc6086d8ab844845f181bec37c335a445ec5d8ff88e87143954d0da"
+  "sha256": "7d5c1f171d1970b5d889af98341c05c85d9390890bfff96785857a307d07fc25"
  },
  "android": {
   "version": "2.1",
   "code": 12,
   "file": "UzakPC.apk",
   "sha256": "eea095f9b5cdd17600289414ed5365faff289c955868ca3c476fa929e5e74ad5",
-  "notes": "Yenilenen arayüz, Ekranını paylaş, elle süre, MAC adresi, gecikme göstergesi, daha akıcı görüntü."
+  "notes": "Uyku süresini elle yazma, program seçerken küçük canlı görüntüler.",
+  "patch": {
+   "base": 12,
+   "number": 1,
+   "file": "UzakPC-12.yama"
+  }
  }
 }
