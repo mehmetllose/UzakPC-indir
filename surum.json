@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "2.7",
+  "version": "2.8",
   "file": "UzakPC.exe",
-  "sha256": "0e874094bca62945b53c116eb15544e17af4a629791882644eb7ca903be021f5"
+  "sha256": "ede2ecfe69c11bc625cd8e17013e8a6a2aaccdff0f20dc292f4449c6f5893a71"
  },
  "android": {
-  "version": "1.9",
-  "code": 10,
+  "version": "2.0",
+  "code": 11,
   "file": "UzakPC.apk",
-  "sha256": "8f9449aa962fd685653fad5d77dd49282b6dbf25766db0cb9a878ac93022898d",
-  "notes": "Cihazların açık, uykuda ya da kapalı olduğu simgede görünür, PC telefondan kapatılabilir, yeni PC menüsü ve üç nokta düğmeleri, Tek program listesi ve ayrı masaüstü yazısı düzeltildi, izin verirsen son görülme."
+  "sha256": "c60721181c3ac20193ecf2bed4cdc575deb037de2d405d213ff4b699b0896cdb",
+  "notes": "Yeni cihaz bağlanırken izin sorulur. Ekranı yalnız izleme düğmesi ve süreli izleme kodu geldi. Ayarlar cihaz başına kaydedilebilir. Yeni renkler, logo ve düzenlenmiş ayarlar."
  }
 }
