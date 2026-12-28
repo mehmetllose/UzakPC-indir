@@ -1,19 +1,14 @@
 {
  "windows": {
-  "version": "2.10",
+  "version": "3.0.1",
   "file": "UzakPC.exe",
-  "sha256": "7d5c1f171d1970b5d889af98341c05c85d9390890bfff96785857a307d07fc25"
+  "sha256": "1d82f18b2277bbc71361ed1e035ae59ee50dc45f19c839577ee4995536a1b7ad"
  },
  "android": {
-  "version": "2.1",
-  "code": 12,
+  "version": "3.0",
+  "code": 14,
   "file": "UzakPC.apk",
-  "sha256": "eea095f9b5cdd17600289414ed5365faff289c955868ca3c476fa929e5e74ad5",
-  "notes": "Uyku süresini elle yazma, program seçerken küçük canlı görüntüler.",
-  "patch": {
-   "base": 12,
-   "number": 1,
-   "file": "UzakPC-12.yama"
-  }
+  "sha256": "e501918bc8e58382d888ef9c32f83a5a8fc39feeee38e325b3fd31ed854c0106",
+  "notes": "Kilit ekranı ve yönetici onayı uzaktan kullanılır, imleç gösterme, cihaz için hatırlama, yuvarlak köşeler."
  }
 }
