@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "2.8",
+  "version": "2.9",
   "file": "UzakPC.exe",
-  "sha256": "ede2ecfe69c11bc625cd8e17013e8a6a2aaccdff0f20dc292f4449c6f5893a71"
+  "sha256": "856c9e040be2f909f91f1d1c1792a67231e2bd1f00416fab07a6f1277a216941"
  },
  "android": {
-  "version": "2.0",
-  "code": 11,
+  "version": "2.1",
+  "code": 12,
   "file": "UzakPC.apk",
-  "sha256": "c60721181c3ac20193ecf2bed4cdc575deb037de2d405d213ff4b699b0896cdb",
-  "notes": "Yeni cihaz bağlanırken izin sorulur. Ekranı yalnız izleme düğmesi ve süreli izleme kodu geldi. Ayarlar cihaz başına kaydedilebilir. Yeni renkler, logo ve düzenlenmiş ayarlar."
+  "sha256": "eea095f9b5cdd17600289414ed5365faff289c955868ca3c476fa929e5e74ad5",
+  "notes": "Yenilenen arayüz, Ekranını paylaş, elle süre, MAC adresi, gecikme göstergesi, daha akıcı görüntü."
  }
 }
