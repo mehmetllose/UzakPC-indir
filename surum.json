@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "3.0.1",
+  "version": "3.1",
   "file": "UzakPC.exe",
-  "sha256": "1d82f18b2277bbc71361ed1e035ae59ee50dc45f19c839577ee4995536a1b7ad"
+  "sha256": "1cc06d01f3aad5a78f59726d8a725489bd6c9f999dc3c0b58fe4673a83deaed8"
  },
  "android": {
-  "version": "3.0",
-  "code": 14,
+  "version": "3.1",
+  "code": 15,
   "file": "UzakPC.apk",
-  "sha256": "e501918bc8e58382d888ef9c32f83a5a8fc39feeee38e325b3fd31ed854c0106",
-  "notes": "Kilit ekranı ve yönetici onayı uzaktan kullanılır, imleç gösterme, cihaz için hatırlama, yuvarlak köşeler."
+  "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
+  "notes": "Giriş ekranında bağlanma, aynı ağ simgesi, daha az takılma, PC'de kenar ışığı, yenilenen telefon ana ekranı"
  }
 }
