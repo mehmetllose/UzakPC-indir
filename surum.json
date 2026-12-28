@@ -1,14 +1,14 @@
 {
  "windows": {
-  "version": "2.6",
+  "version": "2.7",
   "file": "UzakPC.exe",
-  "sha256": "1f24319bc97969d8dcb8cd1c85c04781424cee8a57b231510aa04c047387c80f"
+  "sha256": "0e874094bca62945b53c116eb15544e17af4a629791882644eb7ca903be021f5"
  },
  "android": {
-  "version": "1.8",
-  "code": 9,
+  "version": "1.9",
+  "code": 10,
   "file": "UzakPC.apk",
-  "sha256": "bfdb069a1c9cf01a0f0e85755b6a1949f009a7147e74180669bd52ca67a1ddf5",
-  "notes": "Yeni logo. Uyuyan PC'yi açma, uyku zamanlayıcısı, bağlanabilen cihazlar listesi, sorun bildirme."
+  "sha256": "8f9449aa962fd685653fad5d77dd49282b6dbf25766db0cb9a878ac93022898d",
+  "notes": "Cihazların açık, uykuda ya da kapalı olduğu simgede görünür, PC telefondan kapatılabilir, yeni PC menüsü ve üç nokta düğmeleri, Tek program listesi ve ayrı masaüstü yazısı düzeltildi, izin verirsen son görülme."
  }
 }
