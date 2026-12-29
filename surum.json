@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.2.3",
+  "version": "3.3",
   "file": "UzakPC.exe",
-  "sha256": "9de1c762f6cd43a1eca37ff8825a431ab8c472ba2bc6953dc9be443bbdcd6f9d"
+  "sha256": "7278bfae9762651f6c0babd09a90d8d73960f7168e357e752397ed320aa69d45"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Açık PC yanlışlıkla Kapalı görünürse kendiliğinden düzelir",
+  "notes": "Tek seferlik bağlantı, dosya gönderme göstergesi, resim kopyalama, bağlı olanları görme ve kesme, sade kartlar ve menü",
   "patch": {
    "base": 15,
-   "number": 2,
+   "number": 3,
    "file": "UzakPC-15.yama"
   }
  }
