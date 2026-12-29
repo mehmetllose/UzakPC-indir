@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.2.1",
+  "version": "3.2.2",
   "file": "UzakPC.exe",
-  "sha256": "d1121663b44d84636e8a1ae9ac8a44689e77956f467577766eece46d817eef1e"
+  "sha256": "0b52b430c47ba8b8b779f1653bd9395bcbc1e69189c778d24ca80ba187140d83"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Filmde ağ takılmaları gizlenir, altyazılı filmde de kenar ışığı",
+  "notes": "Açık PC yanlışlıkla Kapalı görünürse kendiliğinden düzelir",
   "patch": {
    "base": 15,
-   "number": 1,
+   "number": 2,
    "file": "UzakPC-15.yama"
   }
  }
