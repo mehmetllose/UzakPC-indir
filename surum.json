@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.3.1",
+  "version": "3.3.2",
   "file": "UzakPC.exe",
-  "sha256": "67639faae8950c1de643567f5637ec418bfa95e8f0d02775427e52779efbaf1e"
+  "sha256": "90b1b3255c9db73f7ed6ceb6aae4e01d99979a8684e5f48184079da0151836d8"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Bulunan hatalar düzeltildi",
+  "notes": "Dosya giderken kopyalanan metin panoda kalır. Çerçeveler net, sayfa geçişleri yumuşak, kaydırma çubuğu ve ipuçları temaya uyar.",
   "patch": {
    "base": 15,
-   "number": 4,
+   "number": 5,
    "file": "UzakPC-15.yama"
   }
  }
