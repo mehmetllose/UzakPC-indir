@@ -1,19 +1,14 @@
 {
  "windows": {
-  "version": "3.6",
+  "version": "3.7",
   "file": "UzakPC.exe",
-  "sha256": "71f1a86163b850adcb86efa5381e55a1a4bec64cf7a937c7aadb4b2dc47cd352"
+  "sha256": "4f6a574e2ece3843a1022f0ee7aa1b3bbf063fd08751a2f3aebe13694a997d4c"
  },
  "android": {
-  "version": "3.1",
-  "code": 15,
+  "version": "3.2",
+  "code": 16,
   "file": "UzakPC.apk",
-  "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Dosyalar, Pano, Görüntü al, Video kaydet, Ekranı karart",
-  "patch": {
-   "base": 15,
-   "number": 9,
-   "file": "UzakPC-15.yama"
-  }
+  "sha256": "3cfe0e95e0a7f983674e6062e0ddc714ad24fa242b9d628af75d5b823aa8c795",
+  "notes": "Fotoğraf yedekleme, Yazıyı kopyala"
  }
 }
