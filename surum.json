@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.5",
+  "version": "3.5.1",
   "file": "UzakPC.exe",
-  "sha256": "3ac2d76095fa4d659e9430b05215dc0b5ca4b92bcf9dfa4daf00ccc273ada4d3"
+  "sha256": "c7c6ac73a35aafd1efcd0dfcf53977768f860e9a96a48852ddba12e251a8896e"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Bağlanma şifresi. PC'yi kapat, Ayrı masaüstü ve Tek program yalnız izin verilen PC'lerde.",
+  "notes": "Şifre penceresi erken kapanmıyor, Bağlan ve Ekle tek düğme",
   "patch": {
    "base": 15,
-   "number": 7,
+   "number": 8,
    "file": "UzakPC-15.yama"
   }
  }
