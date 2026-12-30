@@ -1,14 +1,19 @@
 {
  "windows": {
-  "version": "3.7",
+  "version": "3.8",
   "file": "UzakPC.exe",
-  "sha256": "4f6a574e2ece3843a1022f0ee7aa1b3bbf063fd08751a2f3aebe13694a997d4c"
+  "sha256": "b9bc5c6e8b4432bfccf800f5fbe92caa5133941d665c85da1588c3cf4df16769"
  },
  "android": {
   "version": "3.2",
   "code": 16,
   "file": "UzakPC.apk",
   "sha256": "3cfe0e95e0a7f983674e6062e0ddc714ad24fa242b9d628af75d5b823aa8c795",
-  "notes": "Fotoğraf yedekleme, Yazıyı kopyala"
+  "notes": "Klavye ve fareyi kilitle. TV'de seçili düğme uzaktan da belli. Kenar ışığında filmin yanında çıkan sütunlar giderildi. Cihazı kaydet kapalı gelir.",
+  "patch": {
+   "base": 16,
+   "number": 10,
+   "file": "UzakPC-16.yama"
+  }
  }
 }
