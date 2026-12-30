@@ -1,14 +1,19 @@
 {
  "windows": {
-  "version": "3.9",
+  "version": "3.10",
   "file": "UzakPC.exe",
-  "sha256": "9bb23548bc21c374f02782ed19aa1d12f4378ec791110941505692939ee9bdf9"
+  "sha256": "00b16c1818b31482bdb682b4160373144f27698625e678ccc7eba006a9754168"
  },
  "android": {
   "version": "3.3",
   "code": 17,
   "file": "UzakPC.apk",
   "sha256": "659e764d0f8090be2f0587632328c72fa2560e0d59c37be8bc9f37c53f39b39b",
-  "notes": "Yeni ad: GlowOn."
+  "notes": "Görevler: bağlandığın bilgisayarın açık programlarını gör, kapat ya da sonlandır.",
+  "patch": {
+   "base": 17,
+   "number": 1,
+   "file": "UzakPC-17.yama"
+  }
  }
 }
