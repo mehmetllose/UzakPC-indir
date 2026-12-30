@@ -9,10 +9,10 @@
   "code": 16,
   "file": "UzakPC.apk",
   "sha256": "3cfe0e95e0a7f983674e6062e0ddc714ad24fa242b9d628af75d5b823aa8c795",
-  "notes": "Klavye ve fareyi kilitle. TV'de seçili düğme uzaktan da belli. Kenar ışığında filmin yanında çıkan sütunlar giderildi. Cihazı kaydet kapalı gelir.",
+  "notes": "Reddedilen cihaz hemen yeniden istek gönderebilir.",
   "patch": {
    "base": 16,
-   "number": 10,
+   "number": 11,
    "file": "UzakPC-16.yama"
   }
  }
