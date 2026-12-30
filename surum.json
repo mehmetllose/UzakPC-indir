@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.4",
+  "version": "3.5",
   "file": "UzakPC.exe",
-  "sha256": "b2758e85467784ee608ba67a6d6d92240ff8693f1b74683fdd32885e11df79e0"
+  "sha256": "3ac2d76095fa4d659e9430b05215dc0b5ca4b92bcf9dfa4daf00ccc273ada4d3"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Dosya aktarımı kaldığı yerden sürer, duraklatılır, hız ve kalan süreyi gösterir. Üst satır temayla birleşti.",
+  "notes": "Bağlanma şifresi. PC'yi kapat, Ayrı masaüstü ve Tek program yalnız izin verilen PC'lerde.",
   "patch": {
    "base": 15,
-   "number": 6,
+   "number": 7,
    "file": "UzakPC-15.yama"
   }
  }
