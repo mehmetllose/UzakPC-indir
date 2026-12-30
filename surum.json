@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.5.1",
+  "version": "3.6",
   "file": "UzakPC.exe",
-  "sha256": "c7c6ac73a35aafd1efcd0dfcf53977768f860e9a96a48852ddba12e251a8896e"
+  "sha256": "71f1a86163b850adcb86efa5381e55a1a4bec64cf7a937c7aadb4b2dc47cd352"
  },
  "android": {
   "version": "3.1",
   "code": 15,
   "file": "UzakPC.apk",
   "sha256": "27be0b07993f705e197020075faacf42078e400c098e7b7a36dea792c0b41b6a",
-  "notes": "Şifre penceresi erken kapanmıyor, Bağlan ve Ekle tek düğme",
+  "notes": "Dosyalar, Pano, Görüntü al, Video kaydet, Ekranı karart",
   "patch": {
    "base": 15,
-   "number": 8,
+   "number": 9,
    "file": "UzakPC-15.yama"
   }
  }
