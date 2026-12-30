@@ -1,18 +1,18 @@
 {
  "windows": {
-  "version": "3.8.1",
+  "version": "3.8.2",
   "file": "UzakPC.exe",
-  "sha256": "5ed48a45c75f28541b1803dad9a71df4ef5edf7f95e0756832c0cb5805833022"
+  "sha256": "1c180611bc58789cc591c129bf985b6cc8da47673c2bbc059ba8960ada8fe917"
  },
  "android": {
   "version": "3.2",
   "code": 16,
   "file": "UzakPC.apk",
   "sha256": "3cfe0e95e0a7f983674e6062e0ddc714ad24fa242b9d628af75d5b823aa8c795",
-  "notes": "Reddedilen cihaz hemen yeniden istek gönderebilir.",
+  "notes": "Güncelleme gelince ana ekranda simgesi çıkar.",
   "patch": {
    "base": 16,
-   "number": 11,
+   "number": 12,
    "file": "UzakPC-16.yama"
   }
  }
