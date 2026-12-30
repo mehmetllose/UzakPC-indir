@@ -1,19 +1,14 @@
 {
  "windows": {
-  "version": "3.8.2",
+  "version": "3.9",
   "file": "UzakPC.exe",
-  "sha256": "1c180611bc58789cc591c129bf985b6cc8da47673c2bbc059ba8960ada8fe917"
+  "sha256": "9bb23548bc21c374f02782ed19aa1d12f4378ec791110941505692939ee9bdf9"
  },
  "android": {
-  "version": "3.2",
-  "code": 16,
+  "version": "3.3",
+  "code": 17,
   "file": "UzakPC.apk",
-  "sha256": "3cfe0e95e0a7f983674e6062e0ddc714ad24fa242b9d628af75d5b823aa8c795",
-  "notes": "Güncelleme gelince ana ekranda simgesi çıkar.",
-  "patch": {
-   "base": 16,
-   "number": 12,
-   "file": "UzakPC-16.yama"
-  }
+  "sha256": "659e764d0f8090be2f0587632328c72fa2560e0d59c37be8bc9f37c53f39b39b",
+  "notes": "Yeni ad: GlowOn."
  }
 }
