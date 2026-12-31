@@ -9,10 +9,10 @@
   "code": 17,
   "file": "UzakPC.apk",
   "sha256": "659e764d0f8090be2f0587632328c72fa2560e0d59c37be8bc9f37c53f39b39b",
-  "notes": "Görevler: bağlandığın bilgisayarın açık programlarını gör, kapat ya da sonlandır.",
+  "notes": "Ana ekranın üst kısmı tek satır oldu, cihazların daha yukarıda.",
   "patch": {
    "base": 17,
-   "number": 1,
+   "number": 2,
    "file": "UzakPC-17.yama"
   }
  }
